@@ -36,8 +36,6 @@ Both runs are shown in the summary table so the run-to-run variability is visibl
 | Scoped RAG, run 1 | `rag_scoped` | temperature 0.3 |
 | Scoped RAG, run 2 (canonical) | `rag_scoped_v2` | temperature 0, seed 42 |
 
-# diagram
-
 ## Data and privacy
 
 - **Source:** the `NOTEEVENTS` table of MIMIC-III (credentialed access via PhysioNet). **No data, notes, or outputs containing patient text are included in this repository.**
@@ -77,6 +75,8 @@ ollama pull llama3.2:1b
 - The notebook isn't published but the pipeline and workflow diagram (along with medium writeup) describe the process
 
 ## Pipeline
+
+![Pipeline_Workflow_Image](Pipeline_Workflow_Image.png)
 
 ### Data preparation
 1. Import libraries.
