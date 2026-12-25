@@ -1,0 +1,7 @@
+ollama
+pandas
+chromadb
+sentence-transformers
+scikit-learn
+tabulate
+ipykernel
